@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Mémoire</title>
+    <!-- Lien vers le fichier CSS pour le style -->
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <!-- Section pour les boutons de contrôle du jeu -->
+    <div class="boutons-controle">
+        <span>Commencer le Jeu</span>
+    </div>
+
+    <!-- Section pour afficher les informations du joueur -->
+    <div class="conteneur-info">
+        <div class="nom">
+            Bonjour : <span></span> <!-- Affiche le nom du joueur -->
+        </div>
+        <div class="essais">
+            Essais Incorrects : <span>0</span> <!-- Compteur des essais incorrects -->
+        </div>
+    </div>
+
+    <!-- Section principale contenant les blocs du jeu de mémoire -->
+    <div class="blocs-jeu-memoire">
+
+        <!-- Bloc de jeu pour Rockstar -->
+        <div class="bloc-jeu" data-technologie="rockstar">
+            <div class="face avant"></div> <!-- Face avant du bloc (face cachée) -->
+            <div class="face arriere">
+                <img decoding="async" src="Rockstar.png" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="rockstar">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Rockstar.png" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour Ubisoft -->
+        <div class="bloc-jeu" data-technologie="ubisoft">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Ubisoft.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="ubisoft">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Ubisoft.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour Activision -->
+        <div class="bloc-jeu" data-technologie="activision">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Activision.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="activision">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Activision.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour EA Sports -->
+        <div class="bloc-jeu" data-technologie="EA">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="EASports.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="EA">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="EASports.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour Epic Games -->
+        <div class="bloc-jeu" data-technologie="epicgame">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Epicgame.png" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="epicgame">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Epicgame.png" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour Sony -->
+        <div class="bloc-jeu" data-technologie="sony">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Sony.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="sony">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Sony.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour Nintendo -->
+        <div class="bloc-jeu" data-technologie="nintendo">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Nintendo.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="nintendo"> 
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Nintendo.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour Konami -->
+        <div class="bloc-jeu" data-technologie="konami">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Konami.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="konami">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Konami.jpg" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour 2K Games -->
+        <div class="bloc-jeu" data-technologie="2K">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="2KGames.png" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="2K">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="2KGames.png" alt="">
+            </div>
+        </div>
+
+        <!-- Bloc de jeu pour Spellbound -->
+        <div class="bloc-jeu" data-technologie="spellbound">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Spellbound.png" alt="">
+            </div>
+        </div>
+
+        <div class="bloc-jeu" data-technologie="spellbound">
+            <div class="face avant"></div>
+            <div class="face arriere">
+                <img decoding="async" src="Spellbound.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- Inclusion du fichier JavaScript pour la logique du jeu -->
+    <script src="main.js"></script>
+
+    <!-- Afficher un message -->
+    <div class="essais">
+        Essais incorrects : <span>0</span>
+    </div>
+
+    
+</body>
+
+</html>
+
+
+<!--L3 MIASHS 
+ARDACHAM Mahamat, LOUCHENI Lounes & HAMDOUNI Thilelli-->

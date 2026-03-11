@@ -1,0 +1,137 @@
+/* Applique une boîte de modèle universelle pour faciliter la gestion des bordures et des marges */
+* {
+    box-sizing: border-box;
+}
+
+/* Style général du corps de la page */
+body {
+    font-family: Arial, Tahoma, sans-serif; /* Police de caractères principale */
+    background: url(Mountains.jpg); /* Image de fond */
+    background-size: cover; /* Couvre l'intégralité du conteneur */
+    background-repeat: no-repeat; /* Empêche la répétition de l'image */
+    background-position: center; /* Centre l'image de fond */
+}
+
+/* Conteneur pour le bouton de contrôle au début du jeu */
+.boutons-controle {
+    position: fixed; /* Position fixe pour recouvrir l'écran */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2; /* Met le conteneur au-dessus des autres éléments */
+    background-color: grey; /* Fond gris */
+}
+
+/* Style du bouton "Commencer le Jeu" */
+.boutons-controle span {
+    position: absolute; /* Position absolue pour le centrage */
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%); /* Centre le bouton */
+    background-color: #F44336; /* Couleur de fond rouge */
+    color: white; /* Texte en blanc */
+    padding: 15px 25px; /* Espacement interne */
+    font-size: 30px; /* Taille de la police */
+    text-align: center; /* Alignement du texte au centre */
+    border-radius: 6px; /* Coins arrondis */
+    cursor: pointer; /* Curseur en forme de main */
+}
+
+/* Conteneur pour afficher les informations du jeu */
+.conteneur-info {
+    width: 1080px; /* Largeur fixe */
+    margin: 20px auto 0; /* Centre horizontalement avec une marge en haut */
+    background-color: white; /* Fond blanc */
+    padding: 20px; /* Espacement interne */
+    font-size: 24px; /* Taille de police */
+    overflow: hidden; /* Empêche le dépassement du contenu */
+    border: 2px solid #000000; /* Bordure noire */
+}
+
+/* Style pour afficher le nom du joueur */
+.conteneur-info .nom {
+    float: left; /* Aligne à gauche */
+    width: 50%; /* Occupe 50% de la largeur */
+}
+
+/* Style pour afficher les essais incorrects */
+.conteneur-info .essais {
+    float: right; /* Aligne à droite */
+    width: 50%; /* Occupe 50% de la largeur */
+    text-align: right; /* Alignement du texte à droite */
+}
+
+/* Conteneur principal pour le jeu de mémoire */
+.blocs-jeu-memoire {
+    display: flex; /* Utilise le modèle flexible */
+    width: 1100px; /* Largeur fixe */
+    flex-wrap: wrap; /* Permet le retour à la ligne des blocs */
+    margin: 20px auto; /* Centre horizontalement avec une marge en haut */
+}
+
+/* Désactive les clics lorsqu'une classe spécifique est appliquée */
+.blocs-jeu-memoire.pas-de-clic {
+    pointer-events: none;
+}
+
+/* Style pour chaque bloc de jeu individuel */
+.blocs-jeu-memoire .bloc-jeu {
+    height: 200px; /* Hauteur des blocs */
+    transition: transform .5s; /* Animation de la rotation */
+    transform-style: preserve-3d; /* Maintient l'effet 3D */
+    cursor: pointer; /* Curseur en forme de main */
+    position: relative; /* Position relative pour les enfants */
+    flex: 1 0 200px; /* Taille flexible avec une base de 200px */
+    margin: 0 10px 20px; /* Marges horizontales et verticales */
+}
+
+/* Style pour la face avant des blocs */
+.blocs-jeu-memoire .bloc-jeu .avant {
+    background-color: black; /* Fond noir */
+    line-height: 200px; /* Centre verticalement le contenu */
+}
+
+/* Ajoute un point d'exclamation sur la face avant */
+.blocs-jeu-memoire .bloc-jeu .avant:before {
+    content: '!'; /* Contenu affiché */
+    color: white; /* Couleur du texte */
+    font-size: 140px; /* Taille de la police */
+    font-weight: bold; /* Police en gras */
+}
+
+/* Style pour la face arrière des blocs */
+.blocs-jeu-memoire .bloc-jeu .arriere {
+    background-color: #000000; /* Fond noir */
+    transform: rotateY(180deg); /* Retourne la face arrière */
+}
+
+/* Style pour les images sur la face arrière */
+.blocs-jeu-memoire .bloc-jeu .arriere img {
+    width: 140px; /* Largeur de l'image */
+    height: 140px; /* Hauteur de l'image */
+    margin-top: 30px; /* Décalage vers le bas */
+}
+
+/* Style général pour les faces avant et arrière */
+.blocs-jeu-memoire .bloc-jeu .face {
+    position: absolute; /* Position absolue pour recouvrir le bloc */
+    width: 100%; /* Occupe toute la largeur du bloc */
+    height: 100%; /* Occupe toute la hauteur du bloc */
+    text-align: center; /* Centre le texte horizontalement */
+    backface-visibility: hidden; /* Cache la face arrière lorsqu'elle est tournée */
+    border: 5px solid #000000; /* Bordure noire */
+}
+
+/* Animation pour retourner le bloc lorsqu'il a une correspondance */
+.blocs-jeu-memoire .bloc-jeu.est-retourne,
+.blocs-jeu-memoire .bloc-jeu.a-une-correspondance {
+    -webkit-transform: rotateY(180deg); /* Rotation pour Safari */
+    -moz-transform: rotateY(180deg); /* Rotation pour Firefox */
+    transform: rotateY(180deg); /* Rotation standard */
+    pointer-events: none; /* Désactive les clics sur le bloc retourné */
+}
+
+
+/* L3 MIASHS 
+ARDACHAM Mahamat, LOUCHENI Lounes & HAMDOUNI Thilelli */
